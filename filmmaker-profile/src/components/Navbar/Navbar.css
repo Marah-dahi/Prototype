@@ -1,0 +1,36 @@
+/* 3. Navigation */
+.nav { position: sticky;
+     top: 0; z-index: 20; 
+     display: flex; 
+     align-items: center; 
+     justify-content: space-between; 
+     padding: .8rem clamp(1.2rem, 5vw, 4rem); 
+     background: rgba(28,17,25,.88); 
+     backdrop-filter: blur(10px); 
+     color: var(--on-night);
+     }
+
+.brand { display: flex; 
+    align-items: center; 
+    gap: .8rem; font: 500 1.05rem/1.15 var(--serif); 
+    text-decoration: none; 
+}
+
+.reel { 
+    width: 40px; 
+    height: 40px; 
+    border-radius: 50%; 
+    background: radial-gradient(circle, var(--night) 0 12%,   transparent 13%), radial-gradient(circle at 50% 22%, var(--night) 0 11%, transparent 12%), radial-gradient(circle at 50% 78%, var(--night) 0 11%, transparent 12%), radial-gradient(circle at 22% 50%, var(--night) 0 11%, transparent 12%), radial-gradient(circle at 78% 50%, var(--night) 0 11%, transparent 12%), var(--pink); }
+.nav nav
+ { display: flex; 
+    gap: 2.2rem; 
+    margin-right: auto; 
+    margin-left: 20%; 
+}
+.nav nav a { text-decoration: none; 
+    font-weight: 500; 
+    padding: .5rem 0; 
+    border-bottom: 2px solid transparent; 
+}
+.nav nav a:hover { color: var(--pink);
+     border-color: var(--pink); }

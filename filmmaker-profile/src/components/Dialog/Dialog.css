@@ -1,0 +1,13 @@
+dialog { width: min(46rem, calc(100% - 2rem)); border: 0; border-radius: 22px; padding: 0; background: #fff7f3; color: var(--ink); overflow: auto; max-height: calc(100% - 2rem); box-shadow: 0 30px 80px rgba(20,6,16,.6); }
+dialog::backdrop { background: rgba(28,17,25,.8); backdrop-filter: blur(3px); }
+dialog[open] { animation: pop .25s ease-out; }
+@keyframes pop { from { opacity: 0; transform: translateY(12px) scale(.98); } }
+.x { position: absolute; top: .8rem; right: 1rem; width: 2.3rem; height: 2.3rem; border: 0; border-radius: 50%; background: var(--card); color: var(--plum); font-size: 1.5rem; line-height: 1; z-index: 2; }
+.d { display: grid; grid-template-columns: 14rem 1fr; gap: 1.6rem; padding: 1.5rem; }
+.d .poster { aspect-ratio: auto; min-height: 20rem; border-radius: 14px; }
+.d__body h3 { font-size: 2.1rem; font-weight: 700; padding-right: 2rem; }
+.meta { color: var(--muted); margin: .5rem 0 1rem; }
+.d h4 { font: 700 1rem var(--sans); margin: 1.1rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--card); }
+.small { font-size: .85rem; color: var(--muted); margin: 0; }
+.bar { display: flex; gap: .6rem; margin-top: 1.4rem; flex-wrap: wrap; }
+.bar .btn { padding: .55rem 1.1rem; font-size: .9rem; }

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amina Adebayo – Filmmaker Profile</title>
+  <!-- Fonts load when online; the page falls back to Georgia and Arial when offline -->
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav" id="top">
+    <a class="brand" href="#top"><span class="reel" aria-hidden="true"></span><span>Filmmaker<br>Profile</span></a>
+    <nav aria-label="Page sections">
+      <a href="#top">Home</a>
+      <a href="films.html">Filmography</a>
+    </nav>
+  </header>
+
+  
+  <!--The first things shows to user -->
+  <section class="hero">
+    <figure class="portrait" id="portrait">
+      <!-- Add your photo as assets/images/amina-adebayo.jpg -->
+      <img src="assets/images/amina-adebayo.jpg" alt="Portrait of Amina Adebayo">
+    </figure>
+    <div class="hero__text">
+      <p class="eyebrow">Director</p>
+      <h1 id="name"><span>Amina</span><span>Adebayo</span></h1>
+      <p class="tagline" id="tagline">Exploring memory, place, and what connects us.</p>
+      <a class="btn" href="#films">Explore her films →</a>
+    </div>
+  </section>
+
+
+  <!--The main site's layout -->
+  <main class="layout">
+    <section id="films" aria-labelledby="films-h">
+      <div class="head">
+        <div>
+          <p class="eyebrow eyebrow--line">Filmography</p>
+          <h2 id="films-h">A journey through stories and places</h2>
+        </div>
+        <a class="btn btn--ghost" href="films.html">View all films →</a>
+      </div>
+      <!-- All six films are written here. script.js shows three random ones each time the page loads
+           (data-random="3"). If JavaScript is off, the first three stay visible. -->
+      <div class="grid" id="grid" data-random="3">
+
+        <!--The all films here-->
+
+        <button class="film" type="button" data-id="film-001" data-form="Documentary" aria-label="The Quiet Cartographer, 2023, Documentary. Learn more">
+          <div class="poster" style="--h:310">
+            <img src="assets/images/film-001.svg" alt="Poster artwork for The Quiet Cartographer">
+            <span class="tag">Documentary</span>
+          </div>
+          <div class="film__body">
+            <h3>The Quiet Cartographer</h3>
+            <span class="film__meta">2023 · 11 min</span>
+            <p class="film__text">A mapmaker records disappearing paths along a changing coastline.</p>
+            <span class="more">Learn more →</span>
+          </div>
+        </button>
+
+
+        <button class="film" type="button" data-id="film-102" data-form="Drama" aria-label="Lost Harbour, 2014, Drama. Learn more">
+          <div class="poster" style="--h:20">
+            <img src="assets/images/film-102.svg" alt="Abstract poster artwork for Lost Harbour">
+            <span class="tag">Drama</span>
+          </div>
+          <div class="film__body">
+            <h3>Lost Harbour</h3>
+            <span class="film__meta">2014 · 19 min</span>
+            <p class="film__text">A fictional drama about play, memory and an unexpected home encounter.</p>
+            <span class="more">Learn more →</span>
+          </div>
+        </button>
+
+
+        <button class="film" type="button" data-id="film-073" data-form="Documentary" aria-label="After Garden, 2011, Documentary. Learn more">
+          <div class="poster" style="--h:335">
+            <img src="assets/images/film-073.svg" alt="Abstract poster artwork for After Garden">
+            <span class="tag">Documentary</span>
+          </div>
+          <div class="film__body">
+            <h3>After Garden</h3>
+            <span class="film__meta">2011 · 15 min</span>
+            <p class="film__text">A fictional documentary about power, place and an unexpected factory encounter.</p>
+            <span class="more">Learn more →</span>
+          </div>
+        </button>
+
+
+        <button class="film" type="button" data-id="film-145" data-form="Documentary" hidden aria-label="After Machine, 2015, Documentary. Learn more">
+          <div class="poster" style="--h:290">
+            <img src="assets/images/film-145.svg" alt="Abstract poster artwork for After Machine">
+            <span class="tag">Documentary</span>
+          </div>
+          <div class="film__body">
+            <h3>After Machine</h3>
+            <span class="film__meta">2015 · 6 min</span>
+            <p class="film__text">A fictional documentary about community, home and an unexpected mountain encounter.</p>
+            <span class="more">Learn more →</span>
+          </div>
+        </button>
+
+
+        <button class="film" type="button" data-id="film-037" data-form="Documentary" hidden aria-label="After City, 2019, Documentary. Learn more">
+          <div class="poster" style="--h:350">
+            <img src="assets/images/film-037.svg" alt="Abstract poster artwork for After City">
+            <span class="tag">Documentary</span>
+          </div>
+          <div class="film__body">
+            <h3>After City</h3>
+            <span class="film__meta">2019 · 19 min</span>
+            <p class="film__text">A fictional documentary about migration, grief and an unexpected river encounter.</p>
+            <span class="more">Learn more →</span>
+          </div>
+        </button>
+
+
+
+        <button class="film" type="button" data-id="film-109" data-form="Documentary" hidden aria-label="After Harbour, 2023, Documentary. Learn more">
+          <div class="poster" style="--h:10">
+            <img src="assets/images/film-109.svg" alt="Abstract poster artwork for After Harbour">
+            <span class="tag">Documentary</span>
+          </div>
+          <div class="film__body">
+            <h3>After Harbour</h3>
+            <span class="film__meta">2023 · 10 min</span>
+            <p class="film__text">A fictional documentary about belonging, climate and an unexpected coast encounter.</p>
+            <span class="more">Learn more →</span>
+          </div>
+        </button>
+       <!--End of films-->
+
+      </div>
+    </section>
+
+    <aside class="aside">
+      <section class="card" id="about" aria-labelledby="about-h">
+        <h2 id="about-h"><span class="dash"></span>About Amina</h2>
+        <div id="bio">
+          <p>Amina Adebayo is a fictional filmmaker from the United Kingdom. Since 2011 she has directed six short films, and most of them are documentaries about memory, migration and the places people leave behind.</p>
+          <p>Her one drama, Lost Harbour, was co-directed with Elian Jensen. Two of her documentaries, After City and After Harbour, won at festivals.</p>
+        </div>
+
+        <ul class="facts" id="facts">
+          <li>United Kingdom</li>
+          <li>6 films (2011–2023)</li>
+          <li>Documentary &amp; Drama</li>
+        </ul>
+        
+        <h3>Key themes</h3>
+        <div class="chips" id="themes">
+          <span class="chip">Memory</span>
+          <span class="chip">Power</span>
+          <span class="chip">Place</span>
+          <span class="chip">Migration</span>
+          <span class="chip">Belonging</span>
+          <span class="chip">Play</span>
+        </div>
+      </section>
+      <div class="quote"><span aria-hidden="true">“</span><p>Stories that stay with you.</p></div>
+    </aside>
+  </main>
+
+
+
+  <footer>
+    <span class="strip" aria-hidden="true"></span>
+    <p>Celebrating the art of cinema · A fictional profile for a web development bootcamp. All people and films are invented.</p>
+  </footer>
+
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <button class="x" id="close" type="button" aria-label="Close">×</button>
+    <div class="d">
+      <div id="dialog-poster"></div>
+      <div class="d__body">
+        <h3 id="dialog-title"></h3>
+        <p class="meta" id="dialog-meta"></p>
+        <p id="dialog-synopsis"></p>
+        <h4>Themes</h4><div class="chips" id="dialog-themes"></div>
+        <h4>Awards</h4><p class="small" id="dialog-awards"></p>
+        <div class="bar">
+          <button class="btn" id="prev" type="button">← Previous</button>
+          <button class="btn" id="next" type="button">Next →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="data/filmmaker-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
